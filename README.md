@@ -8,6 +8,8 @@ Período: 6° Período<br>
 Aluno: Gabriel Victor Martins Carvalho</h5>
 
 #
+<img width="596" height="795" alt="rn_image_picker_lib_temp_60c9c4b2-6d45-4904-9ba2-2a1cbe2cbeef" src="https://github.com/user-attachments/assets/dbff420e-bf99-4427-b479-b91bcdab805e" />
+
 ## 1. Padrão Arquitetural
 A aplicação foi desenvolvida utilizando a plataforma Node.js com o framework Express, estruturada rigorosamente sob o padrão arquitetural MVC (Model-View-Controller). Essa abordagem garante uma clara separação de conceitos e responsabilidades dentro do projeto. As rotas interceptam e direcionam as requisições HTTP, os controladores (Controllers) processam as regras de negócio e os modelos (Models) realizam a interface direta com as camadas de persistência. A arquitetura foi desenhada para operar de maneira totalmente stateless (sem estado), o que simplifica o escalonamento horizontal e otimiza a performance em ambientes distribuídos.
 
